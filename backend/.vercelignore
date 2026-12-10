@@ -1,0 +1,12 @@
+.venv/
+.pytest_cache/
+.ruff_cache/
+**/__pycache__/
+*.pyc
+.env
+.env.*
+!.env.example
+/storage/
+/tests/
+/Dockerfile
+/TEAM_TASK_MANAGEMENT.md
