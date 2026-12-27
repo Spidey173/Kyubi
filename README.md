@@ -2,7 +2,7 @@
 
 **A multi-tenant, role-governed CSV analytics and workflow platform** built with **FastAPI**, **PostgreSQL 16**, **SQLAlchemy 2.x**, **Alembic**, **DuckDB/Parquet**, and **React 18**.
 
-- **Live Demo:** [https://csvision-demo.vercel.app/](https://csvision-demo.vercel.app/) *(includes 1-click JWT Demo Login for Admin, Editor, and Viewer roles)*
+- **Live Demo:** [https://kyubi17.vercel.app/](https://kyubi17.vercel.app/) *(includes 1-click JWT Demo Login for Admin, Editor, and Viewer roles)*
 - **CI Workflow:** `.github/workflows/ci.yml` *(PostgreSQL 16 Alembic migrations, Ruff with `S101`, 175 Pytest tests, ESLint, 73 Vitest tests, Vite production build)*
 - **License:** [MIT](LICENSE)
 - **Local API Docs:** `http://localhost:8000/docs` (Swagger UI) & `http://localhost:8000/redoc`
